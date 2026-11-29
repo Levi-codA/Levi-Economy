@@ -12,7 +12,6 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@fluxerjs/core": "^3.4.0",
-    "dotenv": "^16.4.7"
+    "discord.js": "^14.25.1"
   }
 }
